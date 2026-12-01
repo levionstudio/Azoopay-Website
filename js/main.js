@@ -1,39 +1,10 @@
 (function ($) {
     "use strict";
 
-    // Spinner
-    var spinner = function () {
-        setTimeout(function () {
-            if ($('#spinner').length > 0) {
-                $('#spinner').removeClass('show');
-            }
-        }, 1);
-    };
-    spinner();
-    
-    
-    // Initiate the wowjs
-    new WOW().init();
+    if (typeof WOW === "function" && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        new WOW().init();
+    }
 
-
-    // Fixed Navbar
-    $(window).scroll(function () {
-        if ($(window).width() < 992) {
-            if ($(this).scrollTop() > 45) {
-                $('.fixed-top').addClass('bg-white shadow');
-            } else {
-                $('.fixed-top').removeClass('bg-white shadow');
-            }
-        } else {
-            if ($(this).scrollTop() > 45) {
-                $('.fixed-top').addClass('bg-white shadow').css('top', -1);
-            } else {
-                $('.fixed-top').removeClass('bg-white shadow').css('top', 20);
-            }
-        }
-    });
-    
-    
     // Back to top button
     $(window).scroll(function () {
         if ($(this).scrollTop() > 300) {
@@ -109,72 +80,28 @@
             }
         }
     });
-
-    
 })(jQuery);
 
+const contactForm = document.querySelector('#contact-form');
 
+if (contactForm) {
+    contactForm.addEventListener('submit', (event) => {
+        event.preventDefault();
 
-// automatic text
-const dynamicText = document.querySelector("h1 span");
-const words = ["  One Platform Unlimited solutions Grow your business with AZOO PAY"];
+        const fields = new FormData(contactForm);
+        const name = fields.get('name').trim();
+        const email = fields.get('email').trim();
+        const phone = fields.get('phone').trim();
+        const message = fields.get('message').trim();
+        const subject = encodeURIComponent('AZOO PAY enquiry');
+        const body = encodeURIComponent([
+            `Name: ${name}`,
+            `Email: ${email}`,
+            `Phone: ${phone}`,
+            '',
+            message,
+        ].join('\r\n'));
 
-// Variables to track the position and deletion status of the word
-let wordIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-
-const typeEffect = () => {
-    const currentWord = words[wordIndex];
-    const currentChar = currentWord.substring(0, charIndex);
-    dynamicText.textContent = currentChar;
-    dynamicText.classList.add("stop-blinking");
-
-    if (!isDeleting && charIndex < currentWord.length) {
-        // If condition is true, type the next character
-        charIndex++;
-        setTimeout(typeEffect, 40);
-    } else if (isDeleting && charIndex > 0) {
-        // If condition is true, remove the previous character
-        charIndex--;
-        setTimeout(typeEffect, 50);
-    } else {
-        // If word is deleted then switch to the next word
-        isDeleting = !isDeleting;
-        dynamicText.classList.remove("stop-blinking");
-        wordIndex = !isDeleting ? (wordIndex + 1) % words.length : wordIndex;
-        setTimeout(typeEffect, 1200);
-    }
-}
-
-typeEffect();
-
-
-// logo slider
-
-const slider = document.querySelector('.logo-sliders');
-const slideWidth = document.querySelector('.slide').offsetWidth;
-let slides = document.querySelectorAll('.slide');
-let index = 0;
-
-function cloneSlides() {
-    slides.forEach(slide => {
-        let clone = slide.cloneNode(true);
-        slider.appendChild(clone);
+        window.location.href = `${contactForm.action}?subject=${subject}&body=${body}`;
     });
 }
-
-function slideShow() {
-    setInterval(() => {
-        slider.style.transform = `translateX(-${slideWidth * ++index}px)`;
-        if (index >= slides.length) {
-            index = 0;
-            slider.style.transform = 'translateX(0)';
-        }
-    }, 3000);
-}
-
-window.onload = () => {
-    cloneSlides();
-    slideShow();
-};
