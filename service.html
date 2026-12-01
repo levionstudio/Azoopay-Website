@@ -14,8 +14,7 @@
   <!-- Google Web Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <!-- Icon Font Stylesheet -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
@@ -32,199 +31,28 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 
-<style>
-  section {
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    padding: 80px 0 0;
-  }
-
-  section>p {
-    text-align: center;
-
-  }
-
-  section .cards {
-    display: flex;
-    flex-wrap: wrap;
-    max-width: 1200px;
-    margin-top: 50px;
-    padding: 0 10px;
-    justify-content: space-between;
-  }
-
-  section .cards .card {
-    background: white;
-    padding: 30px 10px;
-    list-style: none;
-    border-radius: 5px;
-    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.04);
-    margin-bottom: 40px;
-    width: calc(100% / 3 - 30px);
-    text-align: center;
-  }
-
-  .services .card img {
-    width: 40%;
-    height: 160px;
-
-
-  }
-
-  .services .serv-content .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-  }
-
-
-  .cards .card p {
-    padding: 0 15px;
-    margin-top: 5px;
-    color: #000;
-  }
-
-  .cards .card h3 {
-    color: white;
-    background: #CE0211;
-    font-size: 22px;
-  }
-
-
-
-
-  @media screen and (max-width: 860px) {
-    .navbar .all-links {
-      position: fixed;
-      left: -100%;
-      width: 300px;
-      display: block;
-      height: 100vh;
-      top: 75px;
-      background: #333;
-      transition: left 0.3s ease;
-    }
-
-    .navbar #menu-toggler:checked~.all-links {
-      left: 0;
-    }
-
-    .navbar .all-links li {
-      font-size: 18px;
-    }
-
-    .navbar #hamburger-btn {
-      display: block;
-    }
-
-    section>p {
-      text-align: center;
-    }
-
-    section .cards .card {
-      width: calc(100% / 2 - 15px);
-      margin-bottom: 30px;
-    }
-
-
-    .homepage .content .text {
-      font-size: 17px;
-    }
-
-    .content a {
-      font-size: 16px;
-      padding: 9px 20px;
-    }
-
-    .contact .row {
-      flex-direction: column;
-    }
-
-    .contact .row .col {
-      width: 100%;
-    }
-
-    .contact .row .col:last-child {
-      margin-top: 40px;
-    }
-
-    .homepage {
-      height: 125px;
-      width: 100%;
-      position: relative;
-      margin-top: 68px;
-      background-size: cover;
-    }
-
-    .homepage .content .text {
-      display: none;
-    }
-
-    section .cards .card {
-      background: white;
-      padding: 30px 10px;
-      list-style: none;
-      border-radius: 5px;
-      box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.04);
-      margin-bottom: 40px;
-      width: calc(100% / 3 - 30px);
-      text-align: center;
-    }
-
-    .services .card img {
-      width: 60%;
-      height: 120px;
-      margin-bottom: 5px;
-      border-radius: 10%;
-
-    }
-  }
-
-  @media screen and (max-width: 560px) {
-    section .cards .card {
-      width: 100%;
-      margin-bottom: 30px;
-      align-items: center;
-    }
-  }
-</style>
 
 <body>
-  <!-- Spinner Start -->
-  <div id="spinner"
-    class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-    <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
-  </div>
-  <!-- Spinner End -->
-
-
   <!-- Navbar Start -->
-  <div class="container-fluid fixed-top px-0 wow fadeIn" data-wow-delay="0.1s">
+  <div class="container-fluid fixed-top px-0" data-wow-delay="0.1s">
 
-    <nav class="navbar navbar-expand-lg navbar-light py-lg-10 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+    <nav class="navbar navbar-expand-lg navbar-light px-lg-5" data-wow-delay="0.1s">
       <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
-        <h1 class="display-5 text-primary m-0"><img src="img/Azoologo.jpeg" width="100px"></h1>
+        <img src="img/Azoologo.jpeg" width="100" height="58" alt="AZOO PAY home">
       </a>
-      <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+      <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarCollapse">
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-          <div class="navbar-nav mx-auto py-0">
-            <a href="#home" class="nav-item nav-link active">Home</a>
-            <!-- <a href="index.html" class="nav-item nav-link">About</a> -->
-            <!-- <a href="#overview" class="nav-item nav-link">Overview</a> -->
-            <a href="service.html" class="nav-item nav-link">Services</a>
-            <!-- <a href="index.html" class="nav-item nav-link">Pricing</a> -->
-            <a href="index.html" class="nav-item nav-link">Contact Us</a>
-
-          </div>
-          <a href="https://app.PAYBAZAAR.in/signin"
-            class="btn btn-primary rounded-pill py-2 px-4 ms-3 d-none d-lg-block">Login Now</a>
+        <div class="navbar-nav mx-auto py-0">
+          <a href="index.html" class="nav-item nav-link">Home</a>
+          <!-- <a href="index.html" class="nav-item nav-link">About</a> -->
+          <!-- <a href="#overview" class="nav-item nav-link">Overview</a> -->
+          <a href="service.html" class="nav-item nav-link active" aria-current="page">Services</a>
+          <!-- <a href="index.html" class="nav-item nav-link">Pricing</a> -->
+          <a href="index.html#contact" class="nav-item nav-link">Contact Us</a>
         </div>
-
-        <!-- <a> <button style="border: 1px solid red; border-radius: 5px;">LOGIN</button></a> -->
-
+        <a href="https://app.PAYBAZAAR.in/signin" class="btn btn-primary rounded-pill py-2 px-4 ms-lg-3">Login Now</a>
       </div>
     </nav>
   </div>
@@ -232,14 +60,14 @@
 
 
 
+  <main>
   <!-- Page Header Start -->
   <div class="container-fluid page-header mb-5 wow fadeIn" data-wow-delay="0.1s">
     <div class="container">
       <h1 class="display-3 mb-4 animated slideInDown">Services</h1>
-      <nav aria-label="breadcrumb animated slideInDown">
+      <nav aria-label="Breadcrumb">
         <ol class="breadcrumb mb-0">
           <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item"><a href="#">Pages</a></li>
           <li class="breadcrumb-item active" aria-current="page">Services</li>
         </ol>
       </nav>
@@ -257,49 +85,39 @@
       <!-- <p>Explore our wide range of camping gear services.</p> -->
       <ul class="cards">
         <li class="card">
-          <img src="img/aeps.png" alt="img" width="10px">
-          <h3>Aadhar Enabled Payment System
-          </h3>
-          <p>Aadhaar Enabled Payment Services (AePS), represents a significant stride towards fostering financial
-            inclusion in India. Our platform offers a comprehensive suite of services tailored to meet the financial
-            needs of India's diverse and dynamic population.
-
-          </p>
+          <img src="img/aeps.png" alt="" loading="lazy">
+          <h3>Aadhaar Enabled Payment System</h3>
+          <p>Help customers access Aadhaar-enabled banking services through a local retailer.</p>
         </li>
         <li class="card">
-          <img src="img/recharge.png" alt="img">
-          <h3>Mobile TopUp </h3>
-          <p>Fees and processing times can vary depending on the service provider. but the service is generally fast and
-            convenient for users who need to recharge their mobile phones quickly and easily.
-
-          </p>
+          <img src="img/recharge.png" alt="" loading="lazy">
+          <h3>Mobile recharge</h3>
+          <p>Top up prepaid mobile phones. Fees and processing times vary by service provider.</p>
         </li>
         <li class="card">
-          <img src="img/dth-recharge.png" alt="img">
-          <h3>DTH Recharge</h3>
-          <p>AZOO PAY Retailers can now get the mobile phones and DTH services recharged for their customers and
-            earn attractive commission on every transaction.</p>
+          <img src="img/dth-recharge.png" alt="" loading="lazy">
+          <h3>DTH recharge</h3>
+          <p>Recharge direct-to-home television subscriptions for customers.</p>
         </li>
         <li class="card">
-          <img src="img/section-3-micro-atm.png" alt="img">
+          <img src="img/section-3-micro-atm.png" alt="" loading="lazy">
           <h3>Micro ATM</h3>
-          <p>With the AZOO PAY Micro ATM, a local Kirana store can now become an ATM center providing basic ATM
-            services such as cash withdrawal and deposits.
-            The AZOO PAY Micro ATMs accept all major debit cards.</p>
+          <p>Offer basic ATM services at your store, including cash withdrawals.</p>
         </li>
         <li class="card">
-          <img src="img/qr code.png" alt="img">
-          <h3>QR Code Payment</h3>
-          <p>“Scan and Pay” has undoubtedly become one of the most popular methods of payment to the young generation.
-            Be a part of this contactless payment with AZOO PAY dynamic QR codes.
-
-          </p>
+          <img src="img/qr code.png" alt="" loading="lazy">
+          <h3>QR payments</h3>
+          <p>Accept contactless customer payments using AZOO PAY QR codes.</p>
         </li>
         <li class="card">
-          <img src="img/bus-ticket-booking.png" alt="img">
-          <h3>Travel Services</h3>
-          <p>Capter Money enables its Retailers to accept payments for all utility bills such as water, electricity,
-            Gas, and Broadband through the Bharat Bill Payment System (BBPS).</p>
+          <img src="img/bus-ticket-booking.png" alt="" loading="lazy">
+          <h3>Travel services</h3>
+          <p>Help customers book bus tickets through your store.</p>
+        </li>
+        <li class="card">
+          <img src="img/icon/utility icon.png" alt="" loading="lazy">
+          <h3>Utility bill payments</h3>
+          <p>Accept payments for water, electricity, gas, and broadband bills through the Bharat Bill Payment System (BBPS).</p>
         </li>
       </ul>
     </section>
@@ -361,90 +179,46 @@
   <!-- Callback End -->
 
 
-  <!-- Footer Start -->
-  <div class="container-fluid bg-dark text-light footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
-    <div class="container py-5">
-        <div class="row g-5">
-            <div class="col-lg-3 col-md-6">
-                <h4 class="text-white mb-4">AZOO PAYMENTS MEDIA PVT LTD</h4>
-                <p>At AZOO PAY,
-                    Join us on this transformative journey toward seamless digital payments, and experience a world
-                    where your transactions are as simple as they are secure. Together, we're building a more
-                    financially inclusive India, one transaction at a time.
+  </main>
 
-                </p>
+    <!-- Footer Start -->
+    <footer class="footer">
+        <div class="container footer-layout">
+            <div>
+                <h2>AZOO PAYMENTS MEDIA PVT LTD</h2>
+                <p>Digital payments and everyday banking services for retailers and their customers.</p>
             </div>
-            <div class="col-lg-5 col-md-6">
-                <h4 class="text-white mb-4">Address</h4>
-                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 8826039115 </p>
-
-                <p class="mb-2"><i class="fa fa-envelope me-3"></i>AZOOPAYMENTSMEDIAPVTLTD@yahoo.com</p>
-                <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>C-416 BASEMENT P NO-4-A KH NO-418/288 NEW ASHOK NAGAR NEW ASHOK NAGAR DELHI DELHI 110096
-                </p>
-
-                <!-- <a class="btn btn-link" href="">Financial Consultancy</a>
-                <a class="btn btn-link" href="">Business Loans</a>
-                <a class="btn btn-link" href="">Business Analysis</a> -->
+            <div>
+                <h2>Office and contact</h2>
+                <address>
+                    C-416, Basement, P No. 4-A, KH No. 418/288<br>
+                    New Ashok Nagar, Delhi 110096<br>
+                    +91 8826039115<br>
+                    AZOOPAYMENTSMEDIAPVTLTD@yahoo.com
+                </address>
             </div>
-            <div class="col-lg-4 col-md-6">
-                <h4 class="text-white mb-4">Quick Links</h4>
-                <a class="btn btn-link" href="index.html">Home</a>
-                <!-- <a class="btn btn-link" href="index.html">About Us</a> -->
-                <a class="btn btn-link" href="index.html">Contact Us</a>
-                <a class="btn btn-link" href="terms.html">Terms & Conditions</a>
-                <a class="btn btn-link" href="privcacy_policy.html">Privacy Policy</a>
-                <a class="btn btn-link" href="refundpolicy.html">Refund Policy</a>
+            <div>
+                <h2>Policies</h2>
+                <nav class="policy-links" aria-label="Policies">
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="refundpolicy.html">Refund Policy</a>
+                    <a href="privcacy_policy.html">Privacy Policy</a>
+                </nav>
             </div>
-            <div class="col-lg-3 col-md-6">
-                <!-- <h4 class="text-white mb-4">Follow us </h4> -->
-
-                <!-- <div class="position-relative w-100">
-                    <a href="#"><img src="img/google_playstore.png" width="180px" alt=""></a>
-                </div> -->
-                <!-- <div class="d-flex pt-2">
-                    <a class="btn btn-square btn-outline-light rounded-circle me-2"
-                        href="https://x.com/Paybazaartech" target="_blank"><i class="fab fa-twitter"></i></a>
-                    <a class="btn btn-square btn-outline-light rounded-circle me-2" href=""><i
-                            class="fab fa-facebook-f"></i></a>
-                    <a class="btn btn-square btn-outline-light rounded-circle me-2"
-                        href="https://www.instagram.com/paybazaartech/" target="_blank"><i
-                            class="fab fa-instagram"></i></a>
-                    <a class="btn btn-square btn-outline-light rounded-circle me-2"
-                        href="https://www.linkedin.com/company/first-buzz-tech-private-limited/" target="_blank"><i
-                            class="fab fa-linkedin-in"></i></a>
-                </div> -->
-            </div>
-
         </div>
-    </div>
-</div>
-  <!-- Footer End -->
-
-
-  <!-- Copyright Start -->
-  <div class="container-fluid copyright py-4">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-8 text-center text-md-center mb-3 mb-md-0">
-                &copy; AZOO PAYMENTS MEDIA PVT LTD</a> || Design & Developed by GV InfoTech.org
+        <div class="copyright">
+            <div class="container copyright-layout">
+                <span>&copy; AZOO PAYMENTS MEDIA PVT LTD</span>
+                <span>Designed and developed by GV InfoTech.org</span>
             </div>
-
         </div>
-    </div>
-</div>
-  <!-- Copyright End -->
+    </footer>
+    <!-- Footer End -->
 
   <!-- Back to Top -->
-  <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
-  </div>
+  <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
-  <!-- <script async src='https://d2mpatx37cqexb.cloudfront.net/delightchat-whatsapp-widget/embeds/embed.min.js'></script>
-  <script>
-    var wa_btnSetting = { "btnColor": "#16BE45", "ctaText": "Chat us", "cornerRadius": "50", "marginBottom": "20", "marginLeft": 20, "marginRight": 20, "btnPosition": "left", "whatsAppNumber": "9319187762", "welcomeMessage": "Hii..Welcome to PAYBAZAAR", "zIndex": 999999, "btnColorScheme": "light" };
-    window.onload = () => {
-      _waEmbed(wa_btnSetting);
-    };
-  </script> -->
+
 
   <!-- JavaScript Libraries -->
   <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>

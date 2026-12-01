@@ -14,9 +14,7 @@
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Icon Font Stylesheet -->
@@ -35,76 +33,50 @@
 </head>
 
 <body>
-    <!-- Spinner Start -->
-    <div id="spinner"
-        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
-    </div>
-    <!-- Spinner End -->
-
-
     <!-- Navbar Start -->
-    <div class="container-fluid fixed-top px-0 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container-fluid fixed-top px-0" data-wow-delay="0.1s">
 
-        <nav class="navbar navbar-expand-lg navbar-light py-lg-10 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+        <nav class="navbar navbar-expand-lg navbar-light px-lg-5" data-wow-delay="0.1s">
             <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
-                <h1 class="display-5 text-primary m-0"><img src="img/Azoologo.jpeg" width="100px"></h1>
+                <img src="img/Azoologo.jpeg" width="100" height="58" alt="AZOO PAY home">
             </a>
             <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse"
-                data-bs-target="#navbarCollapse">
+                data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarCollapse">
-                <div class="collapse navbar-collapse" id="navbarCollapse">
-                    <div class="navbar-nav mx-auto py-0">
-                        <a href="#home" class="nav-item nav-link active">Home</a>
-                        <!-- <a href="#about" class="nav-item nav-link">About</a> -->
-                        <!-- <a href="#overview" class="nav-item nav-link">Overview</a> -->
-                        <a href="service.html" class="nav-item nav-link">Services</a>
-                        <!-- <a href="#pricing" class="nav-item nav-link">Pricing</a> -->
-                        <a href="#contact" class="nav-item nav-link">Contact Us</a>
-                        <a href="https://retailer.azoopay.com" class="nav-item nav-link d-lg-none">Login Now</a>
-                    </div>
-                    <a href="https://retailer.azoopay.com"
-                        class="btn btn-primary rounded-pill py-2 px-4 ms-3 d-none d-lg-block">Login Now</a>
+                <div class="navbar-nav mx-auto py-0">
+                    <a href="#home" class="nav-item nav-link active">Home</a>
+                    <!-- <a href="#about" class="nav-item nav-link">About</a> -->
+                    <!-- <a href="#overview" class="nav-item nav-link">Overview</a> -->
+                    <a href="service.html" class="nav-item nav-link">Services</a>
+                    <!-- <a href="#pricing" class="nav-item nav-link">Pricing</a> -->
+                    <a href="#contact" class="nav-item nav-link">Contact Us</a>
+                    <a href="https://retailer.azoopay.com" class="nav-item nav-link d-lg-none">Login Now</a>
                 </div>
-
-                <!-- <a> <button style="border: 1px solid red; border-radius: 5px;">LOGIN</button></a> -->
-
+                <a href="https://retailer.azoopay.com"
+                    class="btn btn-primary rounded-pill py-2 px-4 ms-3 d-none d-lg-block">Login Now</a>
             </div>
         </nav>
     </div>
     <!-- Navbar End -->
 
 
-    <!-- Carousel Start -->
-    <div class="container-fluid p-0 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div id="header-carousel" class="carousel  carousel-fade" data-bs-ride="carousel">
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img class="w-100" src="img/home bg.png" alt="Image">
-                    <div class="carousel-caption">
-                        <div class="container">
-                            <div class="row justify-content-start">
-                                <div class="col-lg-8">
-                                    <p class="d-inline-block text-primary fw-semi-bold animated slideInDown">
-                                        Welcome to AZOO PAYMENTS MEDIA PVT LTD</p>
-                                    <h4 class="display-1 mb-4 animated slideInDown">Make next-level digital payments
-                                        with <span style="color: #005f8d;">AZOO PAYMENTS MEDIA PVT LTD.</span>
-                                    </h4>
-                                    <h1> <span></span>
-                                    </h1>
-                                    <!-- <a href="" class="btn btn-primary py-3 px-5 animated slideInDown">Explore More</a> -->
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+    <main>
+    <section class="home-hero" id="home" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+            <div class="hero-copy">
+                <p class="hero-brand">AZOO PAYMENTS MEDIA PVT LTD</p>
+                <h1 id="hero-title">Make next-level digital payments</h1>
+                <p>One platform to grow your business with AZOO PAY.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="service.html">Explore services</a>
+                    <a class="btn btn-outline-primary" href="#contact">Contact us</a>
                 </div>
             </div>
+            <img class="hero-art" src="img/about-home.png" alt="Digital payments dashboard on desktop and mobile">
         </div>
-    </div>
-
-    <!-- Carousel End -->
+    </section>
 
 
 
@@ -162,37 +134,26 @@
 
 
     <!-- About Start -->
-    <div class="container-xxl py-5" style="margin-top: 80px;">
+    <section class="site-section" id="about" aria-labelledby="about-title">
         <div class="container">
-            <div class="row g-4 align-items-end mb-4">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <img class="img-fluid rounded" src="img/about_img.jpg">
+            <div class="row g-4 g-lg-5 align-items-center">
+                <div class="col-lg-6">
+                    <img class="img-fluid about-image" src="img/about_img.jpg" alt="AZOO PAY digital banking and payment services" loading="lazy">
                 </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <p class="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">About AZOO PAYMENTS
-                        MEDIA PVT LTD
-                    </p>
-                    <h1 class="display-5 mb-4">What is AZOO PAY? </h1>
-                    <p class="mb-4"> At AZOO PAYMENTS MEDIA PVT LTD, we are more than just a financial institution; we
-                        are a catalyst for
-                        inclusive growth and empowerment. Our vision, "To empower every Indian with accessible and
-                        affordable banking & financial services, through innovative fintech solutions," reflects our
-                        commitment to being at the forefront of the financial revolution in India. We believe in
-                        harnessing the power of technology to democratize financial services, making them reachable to
-                        every corner of the nation. </p>
-
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>Dedicated Team</p>
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>Quick settlement from within 1 hour</p>
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>Quick Onboarding</p>
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>24/7 Available</p>
-
-                    <a href="" class="btn btn-primary py-sm-3 px-sm-5 rounded-pill mt-3">Read More</a>
+                <div class="col-lg-6">
+                    <h2 class="section-title" id="about-title">What is AZOO PAY?</h2>
+                    <p>AZOO PAYMENTS MEDIA PVT LTD helps retailers make everyday banking and payments more accessible across India. Our platform brings payment services, recharges, and ticket booking together for local businesses and their customers.</p>
+                    <ul class="about-benefits">
+                        <li>Dedicated team</li>
+                        <li>Settlement within one hour</li>
+                        <li>Quick onboarding</li>
+                        <li>Available 24/7</li>
+                    </ul>
+                    <a href="#overview" class="btn btn-outline-primary">Read about our mission</a>
                 </div>
             </div>
         </div>
-
-    </div>
-    </div>
+    </section>
     <!-- About End -->
 
 
@@ -288,182 +249,78 @@
 
 
     <!-- Service Start -->
-    <div class="container-xxl service py-5">
+    <section class="site-section service-band" id="features" aria-labelledby="features-title">
         <div class="container">
-            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-                <p class="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">Our Services</p>
-                <h1 class="display-5 mb-5"> We Provided Best Services </h1>
+            <div class="section-heading">
+                <h2 class="section-title" id="features-title">Our services</h2>
+                <a class="btn btn-outline-primary" href="service.html">View all services</a>
             </div>
-            <!-- Advanced Feature Start -->
-            <div class="container-xxl py-6" id="features">
-                <div class="container">
-                    <div class="mx-auto text-center wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-
-                    </div>
-                    <div class="row g-4">
-                        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                            <div class="advanced-feature-item text-center rounded py-5 px-4">
-                                <img src="img/aeps.png" alt="" width="130px">
-                                <h4 class="mb-3">AePS Services </h4>
-
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                            <div class="advanced-feature-item text-center rounded py-5 px-4">
-                                <img src="img/icon/utility icon.png" alt="" width="160px" style="margin-bottom: 20px;">
-                                <h4 class="mb-3">Utility Services </h4>
-                                <!-- <p class="m-0">Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam
-                                stet.</p> -->
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                            <div class="advanced-feature-item text-center rounded py-5 px-4">
-                                <img src="img/recharge.png" alt="" width="135px">
-                                <h4 class="mb-3">Recharge </h4>
-
-                            </div>
-                        </div>
-                        <!-- <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
-                            <div class="advanced-feature-item text-center rounded py-5 px-4">
-                                <img src="img/money-transfer.png" alt="" width="120px" style="margin-bottom: 20px;">
-                                <h4 class="mb-3">Money Transfer </h4>
-
-                            </div>
-                        </div> -->
-                    </div>
-                    <div class="row g-4" style="margin-top: 20px;">
-                        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                            <div class="advanced-feature-item text-center rounded py-5 px-4">
-                                <img src="img/bus-ticket-booking.png" alt="" width="120px">
-                                <h4 class="mb-3">Bus Ticket </h4>
-
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                            <div class="advanced-feature-item text-center rounded py-5 px-4">
-                                <img src="img/icon/travel.png" alt="" width="160px" style="margin-bottom: 20px;">
-                                <h4 class="mb-3">Travel Services </h4>
-
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                            <div class="advanced-feature-item text-center rounded py-5 px-4">
-                                <img src="img/qr code.png" alt="" width="150px" style="margin-bottom: 10px;">
-                                <h4 class="mb-3">QR Payment </h4>
-
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
-
-                            <img src="img/white box.png" alt="" width="160px">
-                            <a href="service.html"
-                                class="btn btn-primary rounded-pill py-2 px-4 ms-3 d-none d-lg-block">More</a>
-
-
-                        </div>
-                    </div>
-
-                </div>
-            </div>
+            <ul class="service-grid">
+                <li>
+                    <img src="img/aeps.png" alt="" loading="lazy">
+                    <h3>AePS services</h3>
+                </li>
+                <li>
+                    <img src="img/icon/utility icon.png" alt="" loading="lazy">
+                    <h3>Utility services</h3>
+                </li>
+                <li>
+                    <img src="img/recharge.png" alt="" loading="lazy">
+                    <h3>Recharge</h3>
+                </li>
+                <li>
+                    <img src="img/bus-ticket-booking.png" alt="" loading="lazy">
+                    <h3>Bus ticket booking</h3>
+                </li>
+                <li>
+                    <img src="img/icon/travel.png" alt="" loading="lazy">
+                    <h3>Travel services</h3>
+                </li>
+                <li>
+                    <img src="img/qr code.png" alt="" loading="lazy">
+                    <h3>QR payments</h3>
+                </li>
+            </ul>
         </div>
-    </div>
-    <!-- Advanced Feature End -->
-
-    </div>
-    </div>
+    </section>
     <!-- Service End -->
 
 
     <!-- Projects Start -->
-    <div class="container-xxl py-5">
+    <section class="site-section target-section" aria-labelledby="target-title">
         <div class="container">
-            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-                <p class="d-inline-block border rounded text-primary fw-semi-bold py-1 px-3">AZOO PAYMENTS MEDIA PVT LTD
-                    Target</p>
-                <!-- <h1 class="display-5 mb-5">WHAT WE DO?</h1> -->
-            </div>
-
-
-
+            <h2 class="section-title" id="target-title">Our target</h2>
+            <p class="mb-0">Make everyday financial services accessible and affordable for people across India.</p>
         </div>
-    </div>
+    </section>
     <!-- Projects End -->
 
 
     <!-- Overview Start -->
-    <div class="container-xxl bg-light my-6 py-5" id="overview">
+    <section class="site-section overview-section" id="overview" aria-label="Our mission and vision">
         <div class="container">
-            <div class="row g-5 py-5 align-items-center">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <img class="img-fluid rounded" src="img/mission.png">
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="d-flex align-items-center mb-4">
-                        <h1 style="color: white;" class="mb-0">Mission of AZOO PAYMENTS MEDIA PVT LTD</h1>
-                        <span class="bg-primary mx-2" style="width: 30px; height: 2px;"></span>
-
+            <div class="overview-panel">
+                <div class="row g-4 g-lg-5 align-items-center">
+                    <div class="col-lg-6">
+                        <img src="img/mission.png" alt="" loading="lazy">
                     </div>
-                    <p class="mb-4" style="color: white; font-size: 18px;">Our mission is to simplify financial
-                        transactions and make them accessible to
-                        everyone, especially underserved and unbanked communities. Through continuous innovation, we aim
-                        to provide secure, efficient, and user-friendly digital payment solutions that bridge financial
-                        gaps and drive economic empowerment globally.
-
-                    </p>
-                    <!-- <p><i class="fa fa-check-circle text-primary me-3"></i>Fully customizable</p>
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>User friendly interface</p>
-                    <p class="mb-0"><i class="fa fa-check-circle text-primary me-3"></i>More effective &
-                        poerwfull
-                    </p> -->
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Our mission</h2>
+                        <p>Simplify financial transactions and make them accessible to everyone, especially underserved and unbanked communities. We aim to bridge financial gaps through secure and easy-to-use digital payment services.</p>
+                    </div>
+                </div>
+                <div class="row g-4 g-lg-5 align-items-center">
+                    <div class="col-lg-6 order-lg-2">
+                        <img src="img/vision.png" alt="" loading="lazy">
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <h2 class="section-title">Our vision</h2>
+                        <p>Make financial services accessible to everyone so individuals and businesses can thrive through inclusive digital payments.</p>
+                    </div>
                 </div>
             </div>
-            <div class="row g-5 py-5 align-items-center flex-column-reverse flex-lg-row">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="d-flex align-items-center mb-4">
-                        <h1 style="color: white;" class="mb-0">Vision of AZOO PAYMENTS MEDIA PVT LTD</h1>
-                        <span class="bg-primary mx-2" style="width: 30px; height: 2px;"></span>
-
-                    </div>
-                    <p class="mb-4" style="color: white; font-size: 18px;">To create a world where financial services
-                        are universally accessible, empowering
-                        individuals and businesses to thrive through innovative and inclusive digital payment solutions.
-                    </p>
-                    <!-- <p><i class="fa fa-check-circle text-primary me-3"></i>For displaying web content within the app
-                    </p>
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>API:
-                        Most common method.</p>
-                    <p class="mb-0"><i class="fa fa-check-circle text-primary me-3"></i>Plan authentication and
-                        security measures.
-                    </p> -->
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <img class="img-fluid rounded" src="img/vision.png">
-                </div>
-            </div>
-            <!-- <div class="row g-5 py-5 align-items-center">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <img class="img-fluid rounded" src="img/overview-3.png">
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="d-flex align-items-center mb-4">
-                        <h1 class="mb-0">03</h1>
-                        <span class="bg-primary mx-2" style="width: 30px; height: 2px;"></span>
-                        <h5 class="mb-0">Web & App Security </h5>
-                    </div>
-                    <p class="mb-4">Web and app security is crucial to protect user data, maintain trust, and ensure the
-                        integrity of your systems. Here are key security points to consider for both web and app
-                        platforms:</p>
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>Use multi-factor authentication (MFA)</p>
-
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>Sanitize and validate all user inputs</p>
-                    <p class="mb-0"><i class="fa fa-check-circle text-primary me-3"></i>Plan for regular updates and
-                        maintenance. </p> <br>
-                    <p><i class="fa fa-check-circle text-primary me-3"></i>Secure API endpoints with proper
-                        authorization checks </p>
-                </div>
-            </div> -->
         </div>
-    </div>
+    </section>
     <!-- Overview End -->
 
 
@@ -510,59 +367,33 @@
 
 
     <!-- Process Start -->
-    <div class="container-xxl py-6" style="margin-top: 200px; margin-bottom: 140px;">
+    <section class="site-section" id="presence" aria-labelledby="presence-title">
         <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <img class="img-fluid rounded" src="img/MapChart.png" alt="">
-                    <!-- <video class="img-fluid rounded" src="img/verify.mp4" autoplay></video> -->
+            <div class="row g-4 g-lg-5 align-items-center">
+                <div class="col-lg-6">
+                    <img class="img-fluid presence-map" src="img/MapChart.png" alt="Map of India" loading="lazy">
                 </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <h1 class="mb-4">Our Presence </h1>
-                    <p class="mb-4">A Private Limited is the most popular type of partnership Malta. The limited
-                        liability is, in fact, the only type of company allowed by Companies.
-
-
-                    </p>
-                    <ul class="process mb-0">
-                        <li>
-                            <!-- <span><i class="fa fa-cog"></i></span> -->
-                            <div>
-                                <h5>QR Code Support </h5>
-                                <p>Essential for using QR codes for various purposes, such as making payments, accessing
-                                    information, or completing transactions. the user may need to scan a QR code to
-                                    initiate the transaction.
-
-                                </p>
-                            </div>
-                        </li>
-                        <li>
-                            <!-- <span><i class="fa fa-address-card"></i></span> -->
-                            <div>
-                                <h5>Receive Money </h5>
-                                <p>Receive Money is a term used to describe the process of accepting or collecting funds
-                                    that have been sent or transferred to you by another party. This methods such as
-                                    bank transfers.
-
-                                </p>
-                            </div>
-                        </li>
-                        <li>
-                            <!-- <span><i class="fa fa-check"></i></span> -->
-                            <div>
-                                <h5>Withdraw</h5>
-                                <p>Merchant account to transfer funds to their linked bank account. This allows them to
-                                    access the funds received from customer payments and use them for various purposes.
-                                    personal use.
-
-                                </p>
-                            </div>
-                        </li>
-                    </ul>
+                <div class="col-lg-6">
+                    <h2 class="section-title" id="presence-title">Our presence</h2>
+                    <p>We help retailers bring digital payments and everyday banking services to their communities.</p>
+                    <dl class="presence-services">
+                        <div>
+                            <dt>QR code support</dt>
+                            <dd>Give customers a way to pay by scanning a QR code.</dd>
+                        </div>
+                        <div>
+                            <dt>Receive payments</dt>
+                            <dd>Collect payments from customers for purchases.</dd>
+                        </div>
+                        <div>
+                            <dt>Cash withdrawals</dt>
+                            <dd>Offer cash withdrawals through AePS and Micro ATM services.</dd>
+                        </div>
+                    </dl>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- Process End -->
 
 
@@ -673,26 +504,17 @@
     </div>
     <!-- Pricing End -->
 
-    <div class="container-xxl py-6" id="testimonial" style="margin-top: 140px; margin-bottom: 100px;">
+    <section class="site-section partner-section" id="partners" aria-labelledby="partners-title">
         <div class="container">
-            <div class="mx-auto text-center wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h1 class="mb-3">Our Partners</h1>
-                <p class="mb-5"></p>
-            </div>
-            <div class="slider-container">
-                <div class="logo-sliders">
-                    <div class="slide"><img src="img/icon/icici.png" alt="Logo 1"></div>
-                    <div class="slide"><img src="img/icon/airtel.png" alt="Logo 2"></div>
-                    <div class="slide"><img src="img/icon/axis.png" alt="Logo 3"></div>
-                    <div class="slide"><img src="img/icon/kotak.png" alt="Logo 4"></div>
-                    <div class="slide"><img src="img/icon/axis.png" alt="Logo 5"></div>
-                </div>
-            </div>
+            <h2 class="section-title" id="partners-title">Our partners</h2>
+            <ul class="logo-sliders">
+                <li class="slide"><img src="img/icon/icici.png" alt="ICICI Bank" loading="lazy"></li>
+                <li class="slide"><img src="img/icon/airtel.png" alt="Airtel" loading="lazy"></li>
+                <li class="slide"><img src="img/icon/axis.png" alt="Axis Bank" loading="lazy"></li>
+                <li class="slide"><img src="img/icon/kotak.png" alt="Kotak Mahindra Bank" loading="lazy"></li>
+            </ul>
         </div>
-    </div>
-
-
-
+    </section>
 
     <!-- Testimonial Start -->
     <!-- <div class="container-xxl py-5">
@@ -710,8 +532,8 @@
                         I was always worried about hidden fees with other platforms, but PAYBAZAAR is transparent and
                         trustworthy. Their service is seamless, and I feel more in control of my money.
                     </div>
-                    <!-- <img class="rounded-circle mb-3" src="img/testimonial-1.jpg" alt=""> -->
-    <!-- <h4>Ashok</h4>
+                    <img class="rounded-circle mb-3" src="img/testimonial-1.jpg" alt="">
+                    <h4>Ashok</h4>
 
                 </div>
                 <div class="testimonial-item">
@@ -751,215 +573,115 @@
 
                 </div>
             </div>
-        </div> -->
-    </div>
+        </div>
+    </div> -->
     <!-- Testimonial End -->
 
 
-    <!-- team -->
-    <div class="container-xxl py-6" id="testimonial" style="margin-top: 40px; margin-bottom: 100px;">
-        <div class="container">
-            <div class="mx-auto text-center wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h1 class="mb-3">Leadership</h1>
-                <p class="mb-5"></p>
+    <section class="site-section" id="leadership" aria-labelledby="leadership-title">
+        <div class="container leadership-layout">
+            <h2 class="section-title" id="leadership-title">Leadership</h2>
+            <div class="leadership-profile">
+                <h3>Mr. Mohd Parvez</h3>
+                <p class="mb-0">Director</p>
             </div>
-            <div class="team-container">
-                <!-- <div class="team-card">
-                    <!-- <img src="img/Sanjeev.jpeg" alt="Sanjeev" class="team-photo" /> 
-                    <div class="team-name">Mr. Shakeel Ahmed </div>
-                    <div class="team-role">Director</div>
-                </div> -->
-                <div class="team-card">
-                    <!-- <img src="img/Sanjeev.jpeg" alt="Sanjeev" class="team-photo" /> -->
-                    <div class="team-name">Mr. Mohd Parvez </div>
-                    <div class="team-role">Director</div>
-                </div>
-                <!-- <div class="team-card">
-                    <!-- <img src="img/Sanjeev.jpeg" alt="Sanjeev" class="team-photo" /> 
-                    <div class="team-name">Mrs. Saru Singh </div>
-                    <div class="team-role">Director</div>
-                </div> -->
-
-            </div>
-
         </div>
-    </div>
+    </section>
 
     <!-- Contact Start -->
-    <div class="container-xxl py-6" id="contact" style="margin-top: 100px;">
+    <section class="site-section contact-section" id="contact" aria-labelledby="contact-title">
         <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <h1 class="mb-3">Contact Us
-                    </h1>
-                    <p class="mb-4">WE'RE READY TO HELP YOU</p>
-                    <div class="d-flex mb-4">
-                        <div class="flex-shrink-0 btn-square rounded-circle bg-primary text-white">
-                            <i class="fa fa-phone-alt"></i>
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-6">
+                    <h2 class="section-title" id="contact-title">Contact us</h2>
+                    <div class="contact-details">
+                        <div>
+                            <strong>Phone</strong>
+                            <a href="tel:+918826039115">+91 8826039115</a>
                         </div>
-                        <div class="ms-3">
-                            <p class="mb-2">Call Us</p>
-                            <h5 class="mb-0">+91 8826039115 </h5>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:AZOOPAYMENTSMEDIAPVTLTD@yahoo.com">AZOOPAYMENTSMEDIAPVTLTD@yahoo.com</a>
                         </div>
-                    </div>
-                    <div class="d-flex mb-4">
-                        <div class="flex-shrink-0 btn-square rounded-circle bg-primary text-white">
-                            <i class="fa fa-envelope"></i>
-                        </div>
-                        <div class="ms-3">
-                            <p class="mb-2">Mail Us</p>
-                            <h5 class="mb-0">AZOOPAYMENTSMEDIAPVTLTD@yahoo.com</h5>
-                        </div>
-                    </div>
-                    <div class="d-flex mb-0">
-                        <div class="flex-shrink-0 btn-square rounded-circle bg-primary text-white">
-                            <i class="fa fa-map-marker-alt"></i>
-                        </div>
-                        <div class="ms-3">
-                            <p class="mb-2">Our Office</p>
-                            <h5 class="mb-0">C-416 BASEMENT P NO-4-A KH NO-418/288 NEW ASHOK NAGAR NEW ASHOK NAGAR DELHI DELHI 110096</h5>
+                        <div>
+                            <strong>Office</strong>
+                            <span>C-416, Basement, P No. 4-A, KH No. 418/288, New Ashok Nagar, Delhi 110096</span>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <form action="" method="POST">
+                <div class="col-lg-6">
+                    <form id="contact-form" action="mailto:AZOOPAYMENTSMEDIAPVTLTD@yahoo.com" method="post" enctype="text/plain">
                         <div class="row g-3">
-                            <div class="col-md-6">
-                                <div class="form-floating">
-                                    <input type="hidden" name="access_key" value="920bfb58-60c5-413a-bcc6-0d99c7d86561">
-                                    <input type="text" class="form-control" id="name" placeholder="Your Name"
-                                        name="username" required>
-                                    <label for="name">Your Name</label>
-                                </div>
+                            <div class="col-sm-6">
+                                <label for="contact-name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="contact-name" name="name" autocomplete="name" required>
                             </div>
-                            <div class="col-md-6">
-                                <div class="form-floating">
-                                    <input type="email" class="form-control" id="email" placeholder="Your Email"
-                                        name="email" required>
-                                    <label for="email">Your Email</label>
-                                </div>
-                            </div>
-
-                            <!-- <div class="col-12">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="subject" placeholder="Subject"
-                                        name="subject">
-                                    <label for="subject">Subject</label>
-                                </div>
-                            </div> -->
-                            <div class="col-12">
-                                <div class="form-floating">
-                                    <input type="number" class="form-control" id="subject" placeholder="Number"
-                                        name="number">
-                                    <label for="subject">Number</label>
-                                </div>
+                            <div class="col-sm-6">
+                                <label for="contact-email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="contact-email" name="email" autocomplete="email" required>
                             </div>
                             <div class="col-12">
-                                <div class="form-floating">
-                                    <textarea class="form-control" placeholder="Leave a message here" id="message"
-                                        style="height: 150px"></textarea>
-                                    <label for="message">Message</label>
-                                </div>
+                                <label for="contact-phone" class="form-label">Phone number (optional)</label>
+                                <input type="tel" class="form-control" id="contact-phone" name="phone" autocomplete="tel">
                             </div>
                             <div class="col-12">
-                                <button class="btn btn-primary rounded-pill py-3 px-5" type="submit">Submit</button>
+                                <label for="contact-message" class="form-label">Message</label>
+                                <textarea class="form-control" id="contact-message" name="message" rows="4" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-primary" type="submit" aria-describedby="contact-form-help">Open email draft</button>
+                                <p class="contact-form-help" id="contact-form-help">Your email app opens a draft for you to review and send.</p>
                             </div>
                         </div>
                     </form>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- Contact End -->
+    </main>
 
 
 
 
 
     <!-- Footer Start -->
-    <div class="container-fluid bg-dark text-light footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-5">
-            <div class="row g-5">
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-white mb-4">AZOO PAYMENTS MEDIA PVT LTD</h4>
-                    <p>At AZOO PAY,
-                        Join us on this transformative journey toward seamless digital payments, and experience a world
-                        where your transactions are as simple as they are secure. Together, we're building a more
-                        financially inclusive India, one transaction at a time.
-
-                    </p>
-                </div>
-                <div class="col-lg-5 col-md-6">
-                    <h4 class="text-white mb-4">Address</h4>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 8826039115 </p>
-
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>AZOOPAYMENTSMEDIAPVTLTD@yahoo.com</p>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>C-416 BASEMENT P NO-4-A KH NO-418/288 NEW ASHOK NAGAR NEW ASHOK NAGAR DELHI DELHI 110096
-                    </p>
-
-                    <!-- <a class="btn btn-link" href="">Financial Consultancy</a>
-                    <a class="btn btn-link" href="">Business Loans</a>
-                    <a class="btn btn-link" href="">Business Analysis</a> -->
-                </div>
-                <div class="col-lg-4 col-md-6">
-                    <h4 class="text-white mb-4">Quick Links</h4>
-                    <a class="btn btn-link" href="index.html">Home</a>
-                    <!-- <a class="btn btn-link" href="index.html">About Us</a> -->
-                    <a class="btn btn-link" href="index.html">Contact Us</a>
-                    <a class="btn btn-link" href="terms.html">Terms & Conditions</a>
-                    <a class="btn btn-link" href="privcacy_policy.html">Privacy Policy</a>
-                    <a class="btn btn-link" href="refundpolicy.html">Refund Policy</a>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <!-- <h4 class="text-white mb-4">Follow us </h4> -->
-
-                    <!-- <div class="position-relative w-100">
-                        <a href="#"><img src="img/google_playstore.png" width="180px" alt=""></a>
-                    </div> -->
-                    <!-- <div class="d-flex pt-2">
-                        <a class="btn btn-square btn-outline-light rounded-circle me-2"
-                            href="https://x.com/Paybazaartech" target="_blank"><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-square btn-outline-light rounded-circle me-2" href=""><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-square btn-outline-light rounded-circle me-2"
-                            href="https://www.instagram.com/paybazaartech/" target="_blank"><i
-                                class="fab fa-instagram"></i></a>
-                        <a class="btn btn-square btn-outline-light rounded-circle me-2"
-                            href="https://www.linkedin.com/company/first-buzz-tech-private-limited/" target="_blank"><i
-                                class="fab fa-linkedin-in"></i></a>
-                    </div> -->
-                </div>
-
+    <footer class="footer">
+        <div class="container footer-layout">
+            <div>
+                <h2>AZOO PAYMENTS MEDIA PVT LTD</h2>
+                <p>Digital payments and everyday banking services for retailers and their customers.</p>
+            </div>
+            <div>
+                <h2>Office and contact</h2>
+                <address>
+                    C-416, Basement, P No. 4-A, KH No. 418/288<br>
+                    New Ashok Nagar, Delhi 110096<br>
+                    +91 8826039115<br>
+                    AZOOPAYMENTSMEDIAPVTLTD@yahoo.com
+                </address>
+            </div>
+            <div>
+                <h2>Policies</h2>
+                <nav class="policy-links" aria-label="Policies">
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="refundpolicy.html">Refund Policy</a>
+                    <a href="privcacy_policy.html">Privacy Policy</a>
+                </nav>
             </div>
         </div>
-    </div>
+        <div class="copyright">
+            <div class="container copyright-layout">
+                <span>&copy; AZOO PAYMENTS MEDIA PVT LTD</span>
+                <span>Designed and developed by GV InfoTech.org</span>
+            </div>
+        </div>
+    </footer>
     <!-- Footer End -->
 
-
-    <!-- Copyright Start -->
-    <div class="container-fluid copyright py-4">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-8 text-center text-md-center mb-3 mb-md-0">
-                    &copy; AZOO PAYMENTS MEDIA PVT LTD</a> || Design & Developed by GV InfoTech.org
-                </div>
-
-            </div>
-        </div>
-    </div>
-    <!-- Copyright End -->
-
     <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
-    </div>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
-    <script async src='https://d2mpatx37cqexb.cloudfront.net/delightchat-whatsapp-widget/embeds/embed.min.js'></script>
-    <script>
-        var wa_btnSetting = { "btnColor": "#16BE45", "ctaText": "Chat us", "cornerRadius": "50", "marginBottom": "20", "marginLeft": 20, "marginRight": 20, "btnPosition": "left", "whatsAppNumber": "", "welcomeMessage": "Hii..Welcome", "zIndex": 999999, "btnColorScheme": "light" };
-        window.onload = () => {
-            _waEmbed(wa_btnSetting);
-        };
-    </script>
 
     <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
